@@ -1,6 +1,7 @@
 # The below list is used by defdault.
 # See `https://github.com/StevenBlack/hosts` for details
 ##StevenBlack's list
+
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 
 ##MalwareDomains
