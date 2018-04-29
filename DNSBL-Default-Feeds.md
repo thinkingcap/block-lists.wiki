@@ -3,6 +3,8 @@ DNSBL or DNS block list is for domain name based blocking not ipv4 based blockin
 See `https://github.com/StevenBlack/hosts` for details  
 ##StevenBlack  
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts  
+or  
+https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling/hosts  
 
 ##MalwareDomains  
 https://mirror1.malwaredomains.com/files/justdomains
