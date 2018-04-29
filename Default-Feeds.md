@@ -1,6 +1,6 @@
 # The below list is used by defdault.
 # See `https://github.com/StevenBlack/hosts` for details
-##StevenBlack's list
+##StevenBlack
 
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
 
@@ -16,14 +16,14 @@ http://sysctl.org/cameleon/hosts
 
 https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
 
-##Disconnect.me Tracking
+##Disconnect_Tracking
 
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
 
-##Disconnect.me Ads
+##Disconnect_Ads
 
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
 
-##Hosts-file.net
+##Hosts_file_net
 
 https://hosts-file.net/ad_servers.txt
