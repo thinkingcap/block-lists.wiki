@@ -22,4 +22,10 @@ https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
 
 ##Hosts_file_net  
-https://hosts-file.net/ad_servers.txt
+https://hosts-file.net/ad_servers.txt  
+
+## Ransomware
+https://ransomwaretracker.abuse.ch/downloads/RW_DOMBL.txt  
+https://ransomwaretracker.abuse.ch/downloads/RW_URLBL.txt  
+https://zeustracker.abuse.ch/blocklist.php?download=baddomains  
+https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist  
