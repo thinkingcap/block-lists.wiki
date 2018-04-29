@@ -1,29 +1,23 @@
 DNSBL or DNS block list is for domain name based blocking not ipv4 based blocking.
 # The below list is used by default.
 # See `https://github.com/StevenBlack/hosts` for details
-##StevenBlack
-
+##StevenBlack  
 https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts  
-##MalwareDomains
 
+##MalwareDomains  
 https://mirror1.malwaredomains.com/files/justdomains
 
-##Cameleon
-
+##Cameleon  
 http://sysctl.org/cameleon/hosts
 
-##Zeustracker
-
+##Zeustracker  
 https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
 
-##Disconnect_Tracking
-
+##Disconnect_Tracking  
 https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt
 
-##Disconnect_Ads
-
+##Disconnect_Ads  
 https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt
 
-##Hosts_file_net
-
+##Hosts_file_net  
 https://hosts-file.net/ad_servers.txt
