@@ -1,9 +1,9 @@
-# The below list is used by defdault.
+DNSBL or DNS block list is for domain name based blocking not ipv4 based blocking.
+# The below list is used by default.
 # See `https://github.com/StevenBlack/hosts` for details
 ##StevenBlack
 
-https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
-
+https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts  
 ##MalwareDomains
 
 https://mirror1.malwaredomains.com/files/justdomains
